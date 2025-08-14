@@ -1,41 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# 🌾 FarmersMarket – Next.js Full-Stack Application
 
-## Getting Started
+## 📖 Overview
 
-First, run the development server:
+FarmersMarket is a **full-stack web application** built with **Next.js** and **React**, featuring serverless API routes for backend functionality.
+It provides a seamless platform for customers and vendors with features like authentication, payment processing, and real-time order management.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🚀 Getting Started
+
+### **Prerequisites**
+
+Before running the project, ensure you have:
+
+* **Node.js** ≥ 14
+* **npm** ≥ 6 or **yarn** ≥ 1
+
+### **Installation**
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/your-username/your-repo-name.git
+   cd your-repo-name
+   ```
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+3. **Start the development server**
+
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+### **Environment Variables**
+
+Create a `.env` file in the project root and configure your environment variables (API keys, database credentials, etc.).
+Example:
+
+```env
+NEXT_PUBLIC_API_URL=https://example.com/api
+DATABASE_URL=your_database_url
+STRIPE_SECRET_KEY=your_stripe_secret
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## 🗂 Project Structure
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+```
+.
+├── components   # Reusable React components
+├── pages        # Next.js pages & API routes
+├── public       # Static assets (images, icons, fonts)
+├── styles       # Global styles & theme configuration
+└── utils        # Helper functions and utilities
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Features
 
-## Learn More
+* 🔐 **Authentication & Authorization** – Secure login with NextAuth
+* 💳 **Stripe Integration** – Safe and easy payment processing
+* 🗄 **Supabase Database** – Scalable and real-time data handling
+* 📬 **Contact Form** – Sends email notifications
+* 📊 **Vendor & Customer Dashboards** – Manage orders, track sales
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## 📡 API Documentation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+API endpoints are located in `pages/api`.
+Each endpoint includes inline documentation describing:
 
-## Deploy on Vercel
+* Purpose
+* Parameters
+* Example responses
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
-# pjfarmersmarket
+## 🤝 Contributing
+
+We welcome contributions!
+To contribute:
+
+1. Fork this repo
+2. Create a new branch
+3. Make your changes
+4. Submit a PR with a clear description
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🙏 Acknowledgments
+
+Built with:
+
+* [Next.js](https://nextjs.org/)
+* [React](https://reactjs.org/)
+* [Supabase](https://supabase.com/)
+* [Stripe](https://stripe.com/)
+  Bootstrapped with `create-next-app`.
